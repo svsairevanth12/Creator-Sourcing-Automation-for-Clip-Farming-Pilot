@@ -1,0 +1,26 @@
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+selenium>=4.15.0
+pandas>=2.1.0
+python-dotenv>=1.0.0
+
+# YouTube API
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# Data processing and analysis
+numpy>=1.24.0
+openpyxl>=3.1.0
+
+# Web scraping utilities
+fake-useragent>=1.4.0
+lxml>=4.9.0
+
+# Logging and utilities
+colorama>=0.4.6
+tqdm>=4.66.0
+
+# Optional: For advanced LinkedIn scraping (use with caution)
+# undetected-chromedriver>=3.5.0
