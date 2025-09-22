@@ -1,6 +1,21 @@
-# Creator Sourcing Pipeline
+# 🎯 Creator Sourcing Pipeline
 
 An automated pipeline to identify and analyze micro-creators (software engineers with 5K-20K followers) for content collaboration. The system searches YouTube and LinkedIn to find credible developer-focused content creators who match specific criteria.
+
+## 📁 Project Structure
+
+```
+Creator-Sourcing-Automation/
+├── 📁 src/                     # Core source code
+├── 📁 config/                  # Configuration files
+├── 📁 scripts/                 # Utility scripts
+├── 📁 data/                    # Results and datasets
+├── 📁 docs/                    # Documentation
+├── main.py                     # Main entry point
+└── requirements.txt            # Dependencies
+```
+
+> 📖 **See [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md) for detailed structure documentation**
 
 ## 🎯 Target Personas
 

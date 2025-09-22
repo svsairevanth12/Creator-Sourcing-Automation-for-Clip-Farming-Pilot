@@ -9,7 +9,7 @@ def main():
     print("🌍 Filtering for US and EU creators only...")
     
     # Load the final results
-    df = pd.read_csv('youtube_creators_final.csv')
+    df = pd.read_csv('data/youtube_creators_final.csv')
     
     # Define US and EU country codes
     us_eu_countries = [
@@ -64,7 +64,7 @@ def main():
                                    ascending=[False, False])
     
     # Save filtered results
-    output_file = 'youtube_creators_us_eu_only.csv'
+    output_file = 'data/youtube_creators_us_eu_only.csv'
     us_eu_df.to_csv(output_file, index=False)
     
     print(f"✅ US/EU creators saved to {output_file}")

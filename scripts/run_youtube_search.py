@@ -3,8 +3,14 @@ Custom YouTube search script to get more creators with broader criteria.
 """
 
 import pandas as pd
-from youtube_scraper import YouTubeCreatorFinder
-import config
+import sys
+import os
+
+# Add parent directory to path for imports
+sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+
+from src.youtube_scraper import YouTubeCreatorFinder
+from config import config
 
 def main():
     """Run YouTube search with broader criteria to get more results."""
